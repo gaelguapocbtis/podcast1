@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sprint Backlog - Onda Escolar</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f0f2f5; }
+        header { background-color: #007a33; color: white; padding: 20px; text-align: center; }
+        nav { background-color: #333; overflow: hidden; display: flex; justify-content: center; }
+        nav a { display: block; color: white; text-align: center; padding: 14px 20px; text-decoration: none; font-weight: bold; }
+        nav a:hover { background-color: #ddd; color: black; }
+        .container { max-width: 900px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .sprint-info { background: #e8f5e9; padding: 15px; border-left: 5px solid #2e7d32; margin-bottom: 20px; border-radius: 4px; }
+        .sprint-info h3 { margin-top: 0; color: #2e7d32; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #f4f4f4; color: #333; }
+        .status { padding: 5px 10px; border-radius: 12px; font-size: 0.85em; font-weight: bold; }
+        .todo { background: #ffebee; color: #c62828; }
+        .inprogress { background: #fff3e0; color: #ef6c00; }
+        .done { background: #e8f5e9; color: #2e7d32; }
+        .daily-scrum { background: #f9f9f9; padding: 15px; border: 1px dashed #ccc; border-radius: 5px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Gestión del Sprint (Scrum)</h1>
+        <p>Seguimiento del ciclo de trabajo actual del equipo</p>
+    </header>
+
+    <nav>
+        <a href="index.html">🎧 Podcast</a>
+        <a href="backlog.html">📋 Product Backlog</a>
+        <a href="sprint.html">🏃 Sprint Actual</a>
+    </nav>
+
+    <div class="container">
+        
+        <!-- Información clave del Sprint (Scrum) -->
+        <div class="sprint-info">
+            <h3>Sprint 1: Estructura Base y Reproductor</h3>
+            <p><strong>Meta del Sprint (Sprint Goal):</strong> Construir la estructura visual del sitio y lograr que los episodios de podcast se puedan reproducir correctamente en el navegador.</p>
+            <p><strong>Duración:</strong> 2 semanas (Del 10 al 24 de Noviembre)</p>
+        </div>
+
+        <h2>Sprint Backlog</h2>
+        <p>Tareas desglosadas de las Historias de Usuario seleccionadas para este ciclo.</p>
+
+        <!-- Tabla del Sprint Backlog con estimaciones (Puntos) -->
+        <table>
+            <thead>
+                <tr>
+                    <th>ID Tarea</th>
+                    <th>Descripción de la Tarea</th>
+                    <th>Puntos (Esfuerzo)</th>
+                    <th>Responsable</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>T-01</td>
+                    <td>Crear la estructura de archivos HTML5 (US-01)</td>
+                    <td>3 pts

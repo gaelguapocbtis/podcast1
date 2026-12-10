@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Backlog - Onda Escolar</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f0f2f5; }
+        header { background-color: #cc5200; color: white; padding: 20px; text-align: center; }
+        nav { background-color: #333; overflow: hidden; display: flex; justify-content: center; }
+        nav a { display: block; color: white; text-align: center; padding: 14px 20px; text-decoration: none; font-weight: bold; }
+        nav a:hover { background-color: #ddd; color: black; }
+        .container { max-width: 900px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #f4f4f4; color: #333; }
+        .priority-high { color: red; font-weight: bold; }
+        .priority-medium { color: orange; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Product Backlog</h1>
+        <p>Lista de Requerimientos del Proyecto (Metodología Scrum)</p>
+    </header>
+
+    <nav>
+        <a href="index.html">🎧 Podcast</a>
+        <a href="backlog.html">📋 Product Backlog</a>
+        <a href="sprint.html">🏃 Sprint Board</a>
+    </nav>
+
+    <div class="container">
+        <h2>Historias de Usuario</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Historia de Usuario</th>
+                    <th>Prioridad</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>US-01</td>
+                    <td>Como estudiante, quiero un reproductor web integrado para escuchar el podcast sin salir de la página.</td>
+                    <td class="priority-high">Alta</td>
+                    <td>Completado</td>
+                </tr>
+                <tr>
+                    <td>US-02</td>
+                    <td>Como usuario, quiero ver un listado de episodios anteriores con su descripción para elegir qué escuchar.</td>
+                    <td class="priority-high">Alta</td>
+                    <td>En Sprint actual</td>
+                </tr>
+                <tr>
+                    <td>US-03</td>
+                    <td>Como oyente, quiero poder buscar episodios por categorías (Noticias, Entrevistas).</td>
+                    <td class="priority-medium">Media</td>
+                    <td>Pendiente</td>
+                </tr>
+                <tr>
+                    <td>US-04</td>
+                    <td>Como alumno, quiero una sección de comentarios para dejar retroalimentación a los locutores.</td>
+                    <td class="priority-medium">Media</td>
+                    <td>Pendiente</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
